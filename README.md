@@ -88,3 +88,5 @@ house_price_prediction/
 ## Author
 
 **Rhythm Chauhan**
+
+This project is open source under the MIT License. See the LICENSE file for details.
